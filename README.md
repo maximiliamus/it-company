@@ -1,6 +1,4 @@
-```markdown
-# 🏢 /it-company  
-## Your Personal IT Company™
+# Your Personal IT Company™
 
 > Because why work in a company when you can *be* the company?
 
@@ -26,25 +24,20 @@ All in one place. All in you.
 ## 🧠 Architecture
 
 ```
-
-```
             ┌──────────────────────┐
             │      YOU (CEO)       │
             └─────────┬────────────┘
                       │
     ┌─────────────────┼─────────────────┐
     │                 │                 │
-```
-
 Backend Dev        Frontend Dev        DevOps
-│                 │                 │
-└────────────── YOU ────────────────┘
-│
-QA / Tester
-│
-YOU
-
-````
+    │                 │                 │
+    └────────────── YOU ────────────────┘
+                      │
+                  QA / Tester
+                      │
+                    YOU
+```
 
 > Single point of failure? Yes.  
 > Single point of success? Also yes.
@@ -76,7 +69,7 @@ YOU
 git clone your-brain
 cd /it-company
 npm run overthink
-````
+```
 
 ---
 
@@ -93,12 +86,12 @@ npm run overthink
 
 ## 📊 Performance Metrics
 
-| Metric          | Value           |
-| --------------- | --------------- |
-| Velocity        | ∞ → 0 → ∞       |
-| Productivity    | Depends on кофе |
-| Bugs introduced | Yes             |
-| Bugs fixed      | Also yes        |
+| Metric          | Value             |
+| --------------- | ----------------- |
+| Velocity        | ∞ → 0 → ∞         |
+| Productivity    | Depends on coffee |
+| Bugs introduced | Yes               |
+| Bugs fixed      | Also yes          |
 
 ---
 
@@ -153,5 +146,3 @@ If everything breaks — it's not a bug.
 
 It's a **strategic pivot**.
 
-```
-```
